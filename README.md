@@ -5,7 +5,7 @@
 Kurumsal iş akışları, yüksek etkili web platformları ve çapraz platform mobil uygulamalar geliştiren **Junior Web & Mobil Ürün Geliştiricisi**.
 
 [![GitHub](https://img.shields.io/badge/GitHub-nescatar-181717?style=for-the-badge&logo=github)](https://github.com/nescatar)
-[![Email](https://img.shields.io/badge/Email-enescatar9%40icloud.com-0A66C2?style=for-the-badge&logo=icloud&logoColor=white)](mailto:enescatar9@icloud.com)
+[![Email](https://img.shields.io/badge/Email-enescatarr%40gmail.com-0A66C2?style=for-the-badge&logo=icloud&logoColor=white)](mailto:enescatar9@icloud.com)
 
 </div>
 
