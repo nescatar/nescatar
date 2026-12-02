@@ -36,9 +36,8 @@ I design and ship end-to-end software products — from **enterprise ERP, financ
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | **YILTEX ARMOR** | Ballistic & tactical equipment platform featuring a custom 360° HUD product viewer, multilingual E-Catalog, and hardened backend. | `Turborepo` `Next.js` `TypeScript` `MySQL` `Zod` |
-| **BOLA Language** | Duolingo-inspired gamified English learning platform for kids with interactive learning roadmaps and 3D UI physics. | `Next.js` `Tailwind CSS` `Radix UI` `Framer Motion` |
-| **Milling Insight** | Digital industry magazine & news platform with a custom admin panel, Bento Grid layout, and interactive interview sliders. | `HTML/CSS` `JavaScript` `Custom CMS` |
-| **Gold Beans & Ang Pazarlama** | Branded corporate web experiences with SEO, FAQ automation, and interactive location mapping. | `Next.js` `TypeScript` `Tailwind CSS` |
+| 
+| **Ang Pazarlama** | Branded corporate web experiences with SEO, FAQ automation, and interactive location mapping. | `Next.js` `TypeScript` `Tailwind CSS` |
 
 ### 📱 Mobile, Automation & Media
 | Project | Description | Stack |
@@ -76,11 +75,7 @@ I design and ship end-to-end software products — from **enterprise ERP, financ
 
 ---
 
-## 📊 GitHub Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nescatar&show_icons=true&theme=tokyonight&hide_border=true" alt="Enes Çatar's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nescatar&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+ges" height="165" />
 </div>
 
 ---
