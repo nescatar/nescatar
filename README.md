@@ -36,7 +36,6 @@ I design and ship end-to-end software products — from **enterprise ERP, financ
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | **YILTEX ARMOR** | Ballistic & tactical equipment platform featuring a custom 360° HUD product viewer, multilingual E-Catalog, and hardened backend. | `Turborepo` `Next.js` `TypeScript` `MySQL` `Zod` |
-| 
 | **Ang Pazarlama** | Branded corporate web experiences with SEO, FAQ automation, and interactive location mapping. | `Next.js` `TypeScript` `Tailwind CSS` |
 
 ### 📱 Mobile, Automation & Media
@@ -74,12 +73,6 @@ I design and ship end-to-end software products — from **enterprise ERP, financ
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
 ---
-
-ges" height="165" />
-</div>
-
----
-
 <div align="center">
   <sub>Always building, automating, and refining.</sub>
 </div>
