@@ -2,7 +2,7 @@
 
 # Hi, I'm Enes Çatar 👋
 
-**Full-Stack & Mobile Product Developer** building enterprise workflows, high-impact web platforms, and cross-platform mobile apps.
+**Junior Web & Mobile Product Developer** building enterprise workflows, high-impact web platforms, and cross-platform mobile apps.
 
 [![GitHub](https://img.shields.io/badge/GitHub-nescatar-181717?style=for-the-badge&logo=github)](https://github.com/nescatar)
 [![Email](https://img.shields.io/badge/Email-enescatar9%40icloud.com-0A66C2?style=for-the-badge&logo=icloud&logoColor=white)](mailto:enescatar9@icloud.com)
